@@ -4,7 +4,7 @@ Toxiproxy is a framework for simulating network conditions. It's made specifical
 
 github.com/Shopify/toxiproxy
 
-<img src="https://camo.githubusercontent.com/0529c4e7ec6f9842799a9150ba22a45318b533ca267c0ee12df8356a643f9d90/687474703a2f2f692e696d6775722e636f6d2f734f614e77306f2e706e67" width="30%" height="auto" alt="Toxiproxy logo">
+<img src="https://i.imgur.com/sOaNw0o.png" width="30%" height="auto" alt="Toxiproxy logo">
 
 ## How to use this Makejail
 
